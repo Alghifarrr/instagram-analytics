@@ -1,0 +1,11 @@
+post_id,account_id,account_type,follower_count,media_type,content_category,traffic_source,has_call_to_action,post_datetime,post_date,post_hour,day_of_week,likes,comments,shares,saves,reach,impressions,engagement_rate,followers_gained,caption_length,hashtags_count,performance_bucket_label,total_engagement,day_name
+IG0017173,16,brand,9696,carousel,Photography,Explore,1,2025-09-07 01:00:00,2025-09-07,1,Sunday,1188,48,78,198,5024,6737,30.095541401273884,296,126,8,viral,1512,Sunday
+IG0005227,3,brand,10018,carousel,Food,Hashtags,1,2025-10-19 13:00:00,2025-10-19,13,Sunday,1452,78,51,246,6073,6742,30.0839782644492,431,111,6,viral,1827,Sunday
+IG0017895,8,brand,15986,reel,Technology,External,0,2025-09-15 18:00:00,2025-09-15,18,Monday,1917,57,0,276,8333,12301,27.001080043201732,278,120,7,viral,2250,Monday
+IG0008833,18,brand,7486,reel,Fitness,Reels Feed,1,2025-09-29 12:00:00,2025-09-29,12,Monday,1392,30,75,225,6457,9153,26.668731609106395,676,132,5,viral,1722,Monday
+IG0027388,5,brand,10739,reel,Technology,Home Feed,0,2025-09-09 08:00:00,2025-09-09,8,Tuesday,774,18,30,108,3531,4216,26.338147833474935,996,110,7,viral,930,Tuesday
+IG0004409,17,brand,15923,image,Photography,External,0,2025-10-01 01:00:00,2025-10-01,1,Wednesday,657,0,39,120,3238,4677,25.20074119827054,819,103,9,viral,816,Wednesday
+IG0010353,3,brand,10018,carousel,Music,Explore,0,2025-10-23 02:00:00,2025-10-23,2,Thursday,840,15,45,141,4249,6109,24.499882325253,793,112,6,high,1041,Thursday
+IG0002519,6,brand,10034,reel,Lifestyle,Home Feed,1,2025-11-15 23:00:00,2025-11-15,23,Saturday,1191,36,81,195,6287,7989,23.90647367583903,866,120,5,viral,1503,Saturday
+IG0025295,10,brand,4542,image,Music,Profile,0,2025-10-02 08:00:00,2025-10-02,8,Thursday,2367,48,126,330,12538,16976,22.898388897750838,48,137,11,viral,2871,Thursday
+IG0026747,4,brand,4972,image,Food,Explore,1,2025-11-07 17:00:00,2025-11-07,17,Friday,921,12,36,96,4662,6463,22.844272844272844,873,97,7,high,1065,Friday
